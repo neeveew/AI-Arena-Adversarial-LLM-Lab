@@ -4594,7 +4594,7 @@ static void ReleaseScriptsProtectInstallerDistributions()
         .ToArray();
     Require(werkzeugLocks.Length == 1 && werkzeugLocks[0] == reviewedWerkzeugLock,
         "Python dependency lock must contain only the reviewed Werkzeug 3.1.9 security wheel for GHSA-g6x2-hccm-hh4m");
-    const string reviewedDependencyLockSha256 = "87C75DC40EB50D733B026F22945D43AD55D381256632592DB74F09757ECF3961";
+    const string reviewedDependencyLockSha256 = "C510E0CD84E16817CCBB29AD57C31CF51C43B7BE433401125442BE182D51DFDE";
     var actualDependencyLockSha256 = Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(dependencyLockBytes));
     using (var upstreamLockDocument = JsonDocument.Parse(upstreamLock))
     {

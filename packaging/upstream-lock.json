@@ -21,6 +21,6 @@
     "lockFile": "packaging/searxng-requirements-lock.txt",
     "platform": "win_amd64",
     "pythonAbi": "cp311",
-    "sha256": "87C75DC40EB50D733B026F22945D43AD55D381256632592DB74F09757ECF3961"
+    "sha256": "C510E0CD84E16817CCBB29AD57C31CF51C43B7BE433401125442BE182D51DFDE"
   }
 }
